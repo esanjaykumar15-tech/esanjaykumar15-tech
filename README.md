@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/sanjay-kumar-54bb5b385/)
 [![Instagram](https://img.shields.io/badge/Instagram-151515?style=for-the-badge&logo=instagram&logoColor=D4AF37)](https://www.instagram.com/sanjaykumarx_20/)
+[![Gmail](https://img.shields.io/badge/Gmail-151515?style=for-the-badge&logo=gmail&logoColor=D4AF37)](mailto:esanjaykumar15@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-151515?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/esanjaykumar15-tech)
 
 </div>
